@@ -3,7 +3,8 @@ title: "自分の会議録音から「偉人の名言」を作らせたら、意
 emoji: "🤖"
 type: "tech"
 topics: ["ai", "claudecode", "promptengineering", "業務改善"]
-published: false
+published: true
+published_at: "2026-12-16 09:00"
 publication_name: "stock_inc"
 ---
 
