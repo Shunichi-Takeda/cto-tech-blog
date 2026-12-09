@@ -5,7 +5,7 @@ author: "武田 峻一"
 author_github: "Shunichi-Takeda"
 date: "2026-10-27"
 updated: "2026-10-27"
-stage: "review"
+stage: "published"
 tags:
   - AIエージェント
   - Claude Code
@@ -13,7 +13,7 @@ tags:
   - 業務改善
 category: "ai-agents"
 description: "会議録音の文字起こしから自分の何気ない一言を抜き出し、AIに偉人の名言として真顔で解説させるSkillを作った。笑いが温度差から生まれること、それを壊さないためのルール、録音を使うときの線引き。"
-published_url: ""
+published_url: "https://zenn.dev/stock_inc/articles/ai-meigen-from-own-meetings"
 ---
 
 # 自分の会議録音から「偉人の名言」を作らせたら、意外と面白かった
