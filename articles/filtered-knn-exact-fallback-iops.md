@@ -3,7 +3,8 @@ title: "タイムアウトしたはずの検索が、まだディスクを読ん
 emoji: "🔥"
 type: "tech"
 topics: ["aws", "performance", "検索", "postmortem", "運用"]
-published: false
+published: true
+published_at: "2026-12-23 09:00"
 publication_name: "stock_inc"
 ---
 
