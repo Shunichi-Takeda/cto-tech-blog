@@ -29,3 +29,4 @@ python3 scripts/update_index.py
 | 2026-11-25 | AIに開発を任せる前に、AIに会社を教える — 組織ナレッジと、工程を横断させるレビュー | [articles/teach-ai-your-organization.md](../teach-ai-your-organization.md) | https://zenn.dev/stock_inc/articles/teach-ai-your-organization |
 | 2026-12-09 | 「検証環境は1つで足りる」を撤回した — 課題ごとに作って消すプレビュー環境 | [articles/per-issue-preview-environments.md](../per-issue-preview-environments.md) | https://zenn.dev/stock_inc/articles/per-issue-preview-environments |
 | 2026-12-16 | 自分の会議録音から「偉人の名言」を作らせたら、意外と面白かった | [articles/ai-meigen-from-own-meetings.md](../ai-meigen-from-own-meetings.md) | https://zenn.dev/stock_inc/articles/ai-meigen-from-own-meetings |
+| 2026-12-23 | タイムアウトしたはずの検索が、まだディスクを読んでいた — フィルタ付きk-NNの総当たり転落と、1分平均が隠すIOPS飽和 | [articles/filtered-knn-exact-fallback-iops.md](../filtered-knn-exact-fallback-iops.md) | https://zenn.dev/stock_inc/articles/filtered-knn-exact-fallback-iops |

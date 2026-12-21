@@ -5,7 +5,7 @@ author: "武田 峻一"
 author_github: "Shunichi-Takeda"
 date: "2026-10-27"
 updated: "2026-10-27"
-stage: "review"
+stage: "published"
 tags:
   - AWS
   - パフォーマンス
@@ -14,7 +14,7 @@ tags:
   - 運用
 category: "postmortem"
 description: "テナントで絞り込んだOpenSearchのk-NN検索は、条件次第で近似検索をやめて総当たりに切り替わる。総当たりはクライアントがタイムアウトしても止まらず、再試行と重なるとディスクを飽和させる。CPUは2%、1分平均のIOPSにも出ない障害の追い方。"
-published_url: ""
+published_url: "https://zenn.dev/stock_inc/articles/filtered-knn-exact-fallback-iops"
 ---
 
 # タイムアウトしたはずの検索が、まだディスクを読んでいた — フィルタ付きk-NNの総当たり転落と、1分平均が隠すIOPS飽和
