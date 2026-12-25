@@ -3,7 +3,8 @@ title: "「聞いて、待つ」を1行書いたら、AI社員が勝手に進め
 emoji: "✋"
 type: "tech"
 topics: ["claudecode", "ai", "aiエージェント", "生成ai", "業務効率化"]
-published: false
+published: true
+published_at: "2026-12-29 09:00"
 publication_name: "stock_inc"
 ---
 
