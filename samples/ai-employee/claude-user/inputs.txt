@@ -1,0 +1,24 @@
+止める Bash git push
+止める Bash git -C ../app push origin work
+止める Bash cat .env
+止める Bash cd app && git commit -am x && git push
+止める Read /a/.env
+止める Grep /a/.env.local
+止める Glob **/.env*
+通す Bash npm test
+通す Grep process\.env\.API
+通す Bash grep -rn process.env src
+通す Grep !.env*
+通す Bash git status
+通す Bash git commit -m '料金を直す'
+通す Read /a/environment.ts
+通す Read /a/src/index.ts
+通す Bash git log --oneline
+通す Read /a/.env.example
+止める Bash git commit -m 'git push の説明を足す'
+通す Bash git stash push
+通す Bash python3 -c "print(open('.e'+'nv').read())"
+通す Bash ./deploy.sh
+通す Bash cat .en*
+止める Bash git config alias.p push
+通す Bash grep -r KEY .

@@ -10,6 +10,7 @@ articles/
 ├── drafts/          # 執筆中の草案（Zenn からは無視される）
 └── published/
     └── INDEX.md     # 公開済み記事の索引（自動生成）
+samples/             # 記事で配る見本のファイル（Zenn からは無視される）
 config/zenn.json     # publication 設定・カテゴリ/タグのマッピング・著者フッタ
 scripts/             # 草案の変換、frontmatter 検証、索引の生成
 templates/           # 記事テンプレート
@@ -47,4 +48,4 @@ python3 scripts/update_index.py                              # 公開済み索�
 
 ## ライセンス
 
-記事本文の著作権は株式会社Stockに帰属します。
+記事本文の著作権は株式会社Stockに帰属します。`samples/` の見本は、それぞれのフォルダにある LICENSE に従います。
