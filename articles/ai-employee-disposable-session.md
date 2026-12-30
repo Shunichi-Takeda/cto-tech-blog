@@ -3,7 +3,8 @@ title: "記録の無い「確認済み」に印を付けさせたら、引き継
 emoji: "📝"
 type: "tech"
 topics: ["claudecode", "ai", "aiエージェント", "生成ai", "業務改善"]
-published: false
+published: true
+published_at: "2026-12-30 09:00"
 publication_name: "stock_inc"
 ---
 
