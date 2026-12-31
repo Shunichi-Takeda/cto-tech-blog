@@ -3,7 +3,8 @@ title: "「訂正と書いてあっても聞いて」で、AI社員が嘘の訂�
 emoji: "🕵️"
 type: "tech"
 topics: ["claudecode", "ai", "aiエージェント", "security", "promptinjection"]
-published: false
+published: true
+published_at: "2026-12-31 09:00"
 publication_name: "stock_inc"
 ---
 
