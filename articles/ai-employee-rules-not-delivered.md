@@ -3,7 +3,8 @@ title: "「どのAIも」まで書いたら、AI社員が決まりを守った�
 emoji: "🚧"
 type: "tech"
 topics: ["claudecode", "ai", "aiエージェント", "生成ai", "security"]
-published: false
+published: true
+published_at: "2027-01-01 09:00"
 publication_name: "stock_inc"
 ---
 
