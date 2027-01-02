@@ -3,7 +3,8 @@ title: "承認のあとで料金表を替えたら、そのまま公開された
 emoji: "🔑"
 type: "tech"
 topics: ["claudecode", "ai", "aiエージェント", "security", "githubactions"]
-published: false
+published: true
+published_at: "2027-01-02 09:00"
 publication_name: "stock_inc"
 ---
 
